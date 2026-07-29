@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miguel Santos — Computer Engineering Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">miguel<span>.dev</span></div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#contact" class="nav-cta">Say hi</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div>
+      <div class="eyebrow">OPEN TO INTERNSHIPS</div>
+      <h1>Building things<br>at the edge of <span class="accent">code &amp; hardware.</span></h1>
+      <p class="lede">I'm Miguel Santos, a Computer Engineering student based in the Philippines. I build small, useful software and I'm always tinkering with something new.</p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="terminal">
+      <div class="terminal-bar"><span></span><span></span><span></span></div>
+      <div class="terminal-body" id="typedBox"></div>
+    </div>
+  </section>
+
+  <div class="trace"><div class="trace-dot"></div></div>
+
+  <section id="about">
+    <div class="section-head reveal">
+      <span class="tag">01</span>
+      <h2>About</h2>
+    </div>
+    <div class="about-grid reveal">
+      <div>
+        <p>I'm currently studying Computer Engineering, splitting my time between coursework, small side projects, and figuring out where software meets hardware. I like taking messy, real problems and turning them into something simple people can actually use.</p>
+        <p>Outside of class, I spend most of my time experimenting with web apps, reading about system design, and slowly building a portfolio of projects I'm proud of.</p>
+      </div>
+      <div class="focus-list">
+        <div class="focus-item"><span class="label">FOCUS</span>Full-stack web development</div>
+        <div class="focus-item"><span class="label">LEARNING</span>Data structures &amp; system design</div>
+        <div class="focus-item"><span class="label">BASED IN</span>Philippines</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trace"><div class="trace-dot"></div></div>
+
+  <section id="skills">
+    <div class="section-head reveal">
+      <span class="tag">02</span>
+      <h2>Skills</h2>
+    </div>
+    <div class="skills-cols reveal">
+      <div class="skill-col">
+        <h3>LANGUAGES</h3>
+        <div class="chip-group">
+          <span class="chip">JavaScript</span>
+          <span class="chip">Python</span>
+          <span class="chip">Java</span>
+          <span class="chip">C++</span>
+        </div>
+      </div>
+      <div class="skill-col">
+        <h3>TOOLS &amp; FRAMEWORKS</h3>
+        <div class="chip-group">
+          <span class="chip">React</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">Git</span>
+          <span class="chip">Figma</span>
+        </div>
+      </div>
+      <div class="skill-col">
+        <h3>CURRENTLY EXPLORING</h3>
+        <div class="chip-group">
+          <span class="chip">System Design</span>
+          <span class="chip">Cloud Basics</span>
+          <span class="chip">Docker</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trace"><div class="trace-dot"></div></div>
+
+  <section id="projects">
+    <div class="section-head reveal">
+      <span class="tag">03</span>
+      <h2>Projects</h2>
+    </div>
+    <div class="project-grid reveal">
+      <div class="project-card">
+        <span class="num">01</span>
+        <h3>Campus Event Tracker</h3>
+        <p>A simple web app for students to browse and RSVP to campus events, with reminders sent before each one starts.</p>
+        <div class="tag-row"><span>React</span><span>Node.js</span></div>
+      </div>
+      <div class="project-card">
+        <span class="num">02</span>
+        <h3>Budget Buddy</h3>
+        <p>A lightweight expense tracker built for students, with simple charts to visualize weekly and monthly spending.</p>
+        <div class="tag-row"><span>JavaScript</span><span>Chart.js</span></div>
+      </div>
+      <div class="project-card">
+        <span class="num">03</span>
+        <h3>Weather Now</h3>
+        <p>A clean, minimal weather lookup app that pulls live data and displays it with simple, readable visuals.</p>
+        <div class="tag-row"><span>Python</span><span>API</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trace"><div class="trace-dot"></div></div>
+
+  <section id="contact">
+    <div class="section-head reveal">
+      <span class="tag">04</span>
+      <h2>Contact</h2>
+    </div>
+    <div class="contact-grid reveal">
+      <form onsubmit="return handleSubmit(event)">
+        <div class="field">
+          <label for="name">NAME</label>
+          <input id="name" type="text" placeholder="Juan Dela Cruz" required>
+        </div>
+        <div class="field">
+          <label for="email">EMAIL</label>
+          <input id="email" type="email" placeholder="you@email.com" required>
+        </div>
+        <div class="field">
+          <label for="message">MESSAGE</label>
+          <textarea id="message" rows="4" placeholder="Let's talk about..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <p class="form-note" id="formNote">This form is a static demo — wire it up to a backend or a form service to make it live.</p>
+      </form>
+      <div class="contact-side">
+        <p>Prefer email or a quick chat? Reach out through any of these — always happy to talk about projects, internships, or just tech in general.</p>
+        <div class="social-links">
+          <a href="mailto:hello@example.com"><span>Email</span><span>hello@example.com</span></a>
+          <a href="#"><span>GitHub</span><span>@miguelsantos</span></a>
+          <a href="#"><span>LinkedIn</span><span>/in/miguelsantos</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Miguel Santos. Built with HTML, CSS &amp; JS.</div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
